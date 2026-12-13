@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voltameleon — Политика конфиденциальности / Privacy Policy</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <style>
+    :root,
+    [data-theme="dark"] {
+      --bg: #0A111D;
+      --card: #131C2B;
+      --elevated: #1C273B;
+      --border: #243248;
+      --text: #F3F6FC;
+      --muted: #96A3B8;
+      --mint: #00E68A;
+      --mint-dim: rgba(0, 230, 138, 0.14);
+      --mint-border: rgba(0, 230, 138, 0.35);
+      --header-bg: rgba(10, 17, 29, 0.84);
+    }
+
+    [data-theme="light"] {
+      --bg: #F3F6FA;
+      --card: #FFFFFF;
+      --elevated: #E9EFF7;
+      --border: #DCE4F0;
+      --text: #0F172A;
+      --muted: #5B677B;
+      --mint: #00A865;
+      --mint-dim: rgba(0, 168, 101, 0.12);
+      --mint-border: rgba(0, 168, 101, 0.34);
+      --header-bg: rgba(243, 246, 250, 0.88);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 750;
+      font-size: 1.12rem;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: block;
+    }
+
+    .controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .back-link {
+      color: var(--mint);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 650;
+      margin-right: 6px;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .pill-switch {
+      display: inline-flex;
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .pill-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .pill-btn.active {
+      background: var(--mint-dim);
+      color: var(--mint);
+      box-shadow: inset 0 0 0 1px var(--mint-border);
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--elevated);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 20px 54px;
+    }
+
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hero-card h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .mascot-mini {
+      width: 120px;
+      border-radius: 16px;
+      background: #0D1626;
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .mascot-mini img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 650;
+      background: var(--mint-dim);
+      color: var(--mint);
+      border: 1px solid var(--mint-border);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    code {
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.88em;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--mint);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    [data-lang].visible {
+      display: block;
+    }
+
+    @media (max-width: 620px) {
+      .hero-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .back-link span {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="Voltameleon icon" />
+        <span>Voltameleon</span>
+      </a>
+
+      <div class="controls">
+        <a href="index.html" class="back-link" id="backLink">← <span>На главную</span></a>
+        <div class="pill-switch" role="group" aria-label="Language switch">
+          <button type="button" class="pill-btn active" data-set-lang="ru">RU</button>
+          <button type="button" class="pill-btn" data-set-lang="en">EN</button>
+        </div>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="themeIcon">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="hero-card">
+      <div>
+        <h1 id="pageTitle">Политика конфиденциальности</h1>
+        <p id="subtitle">Voltameleon • com.voltpulse.app</p>
+      </div>
+      <div class="mascot-mini">
+        <img src="assets/mascot_sleeping.png" alt="Voltameleon mascot" />
+      </div>
+    </div>
+
+    <!-- RUSSIAN -->
+    <main data-lang="ru" class="visible">
+      <div class="badge-row">
+        <span class="badge">100% офлайн</span>
+        <span class="badge">Без разрешения INTERNET</span>
+        <span class="badge">Без рекламы и трекеров</span>
+      </div>
+
+      <section class="card">
+        <h2>1. Общие положения</h2>
+        <p>
+          <strong>Voltameleon</strong> (идентификатор пакета <code>com.voltpulse.app</code>) — автономное Android-приложение для мониторинга состояния аккумулятора, расчёта циклов зарядки/разрядки и звуковых/вибро-оповещений.
+        </p>
+        <p>
+          Приложение разработано по принципу полной конфиденциальности: в нём <strong>отсутствует разрешение <code>android.permission.INTERNET</code></strong>, нет рекламы, аналитических SDK, телеметрических серверов или сторонних трекеров.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Какие данные обрабатываются и где они хранятся</h2>
+        <p>Все данные читаются напрямую через стандартные системные API Android и хранятся исключительно в памяти вашего устройства:</p>
+        <ul>
+          <li><strong>Телеметрия батареи:</strong> уровень заряда (%), статус питания, ток (мА), напряжение (мВ), температура (°C), счётчик заряда, длительность сеансов с включённым/выключенным экраном и ночной простой (<code>voltameleon_telemetry.db</code>, локальный DataStore).</li>
+          <li><strong>Пользовательские настройки:</strong> тема оформления, пороги оповещений, выбранный локальный сигнал, параметры вибрации (Preferences DataStore).</li>
+          <li><strong>Никакой передачи третьим лицам:</strong> поскольку у приложения нет доступа к сети, никакая информация не отправляется на внешние серверы автоматически или в фоновом режиме.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Системное резервное копирование Android</h2>
+        <p>
+          Если на вашем устройстве включено системное резервное копирование Android, в бэкап могут включаться только настройки оформления и оповещений. Локальная база данных телеметрии и журналы сеансов явно исключены из правил резервного копирования.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Системные разрешения</h2>
+        <ul>
+          <li><code>POST_NOTIFICATIONS</code> — отображение уведомления фонового мониторинга и сигналов о достижении порога заряда/разряда.</li>
+          <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code> — непрерывное отслеживание уровня заряда и обновление виджета.</li>
+          <li><code>VIBRATE</code> — виброотклик при срабатывании оповещения.</li>
+          <li><code>RECEIVE_BOOT_COMPLETED</code> и <code>WAKE_LOCK</code> — планирование периодического обновления виджета после перезагрузки устройства.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Обратная связь с автором</h2>
+        <p>
+          На экране «Настройки» предусмотрена кнопка «Связаться с автором». Она открывает ваш установленный почтовый клиент (через системный <code>ACTION_SENDTO</code>) с предзаполненным черновиком письма на адрес <a href="mailto:voltameleon.app@mail.ru">voltameleon.app@mail.ru</a>.
+        </p>
+        <p>
+          В черновик подставляется компактная техническая диагностика (версия приложения, модель устройства, версия Android, снимок датчиков батареи, настройки оповещений и 5 последних событий). Отправка письма происходит <strong>исключительно по вашей инициативе</strong> — вы можете просмотреть, изменить или удалить любую информацию перед отправкой.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Удаление данных и контакты</h2>
+        <p>
+          Чтобы полностью удалить все данные приложения, очистите данные Voltameleon в настройках Android или удалите приложение.
+        </p>
+        <p>
+          По вопросам конфиденциальности и поддержки пишите на: <a href="mailto:voltameleon.app@mail.ru">voltameleon.app@mail.ru</a>.
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main data-lang="en">
+      <div class="badge-row">
+        <span class="badge">100% Offline</span>
+        <span class="badge">No INTERNET Permission</span>
+        <span class="badge">No Ads or Trackers</span>
+      </div>
+
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>
+          <strong>Voltameleon</strong> (package ID <code>com.voltpulse.app</code>) is an offline Android utility for battery monitoring, charge/discharge cycle analytics, and threshold alerts.
+        </p>
+        <p>
+          Privacy is enforced at the manifest level: the app <strong>does not declare the <code>android.permission.INTERNET</code> permission</strong>, contains no advertisements, no analytics SDKs, no telemetry backends, and no third-party trackers.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Data Processed and Local Storage</h2>
+        <p>All metrics are read from standard Android system APIs and stored solely on your device:</p>
+        <ul>
+          <li><strong>Battery telemetry:</strong> charge level (%), charging status, current (mA), voltage (mV), temperature (°C), charge counter, screen-on/off session durations, and overnight standby stats (local SQLite database <code>voltameleon_telemetry.db</code> and local DataStore).</li>
+          <li><strong>User preferences:</strong> theme selection, alert thresholds, selected local alert sound URI, and vibration settings (Preferences DataStore).</li>
+          <li><strong>Zero network transmission:</strong> without network permissions, Voltameleon cannot and does not transmit any data externally in the foreground or background.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Android Backup Rules</h2>
+        <p>
+          If Android Auto Backup is enabled on your device, only app preferences (theme and alert settings) are eligible for backup. The local telemetry database, session anchors, and diagnostic error log are explicitly excluded.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Permissions Used</h2>
+        <ul>
+          <li><code>POST_NOTIFICATIONS</code> — displaying the ongoing monitoring notification and battery threshold alerts.</li>
+          <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code> — real-time battery tracking and widget synchronization.</li>
+          <li><code>VIBRATE</code> — vibration feedback when an alert triggers.</li>
+          <li><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>WAKE_LOCK</code> — scheduling periodic widget updates after device reboot.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Voluntary Support &amp; Diagnostics Email</h2>
+        <p>
+          In Settings, the "Contact Author" button launches your chosen email client (via Android <code>ACTION_SENDTO</code>) with a pre-filled draft addressed to <a href="mailto:voltameleon.app@mail.ru">voltameleon.app@mail.ru</a>.
+        </p>
+        <p>
+          The draft includes a compact diagnostic summary (app version, device model, Android version, current battery sensor readings, alert settings, and the last 5 local events). Sending an email is <strong>strictly user-initiated</strong>; you can review, edit, or delete any part of the message before sending.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Data Deletion &amp; Contact</h2>
+        <p>
+          You can erase all locally stored data at any time by clearing the app storage in Android Settings or uninstalling Voltameleon.
+        </p>
+        <p>
+          For privacy questions or feedback, contact: <a href="mailto:voltameleon.app@mail.ru">voltameleon.app@mail.ru</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="index.html" id="footerHome">Voltameleon</a> • Дата обновления / Last updated: 12.12.2026
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var curLang = "ru";
+      var curTheme = "dark";
+
+      function setTheme(theme) {
+        curTheme = theme === "light" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", curTheme);
+        try { localStorage.setItem("vp_theme", curTheme); } catch (e) {}
+        var icon = document.getElementById("themeIcon");
+        if (curTheme === "light") {
+          icon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+        } else {
+          icon.innerHTML = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>';
+        }
+      }
+
+      function setLang(lang) {
+        curLang = lang === "en" ? "en" : "ru";
+        try { localStorage.setItem("vp_lang", curLang); } catch (e) {}
+        document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === curLang);
+        });
+        document.querySelectorAll("[data-lang]").forEach(function (el) {
+          el.classList.toggle("visible", el.getAttribute("data-lang") === curLang);
+        });
+        document.documentElement.lang = curLang;
+
+        var backLink = document.getElementById("backLink");
+        var pageTitle = document.getElementById("pageTitle");
+        var subtitle = document.getElementById("subtitle");
+        var footerHome = document.getElementById("footerHome");
+
+        if (curLang === "en") {
+          pageTitle.textContent = "Privacy Policy";
+          subtitle.textContent = "Voltameleon • com.voltpulse.app";
+          document.title = "Voltameleon — Privacy Policy";
+          backLink.innerHTML = '← <span>Back to Home</span>';
+          backLink.href = "index.html?lang=en";
+          footerHome.href = "index.html?lang=en";
+        } else {
+          pageTitle.textContent = "Политика конфиденциальности";
+          subtitle.textContent = "Voltameleon • com.voltpulse.app";
+          document.title = "Voltameleon — Политика конфиденциальности";
+          backLink.innerHTML = '← <span>На главную</span>';
+          backLink.href = "index.html";
+          footerHome.href = "index.html";
+        }
+      }
+
+      document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setLang(btn.getAttribute("data-set-lang"));
+        });
+      });
+      document.getElementById("themeToggle").addEventListener("click", function () {
+        setTheme(curTheme === "dark" ? "light" : "dark");
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var initLang = params.get("lang") || (function () { try { return localStorage.getItem("vp_lang"); } catch (e) { return null; } })() || "ru";
+      var initTheme = (function () { try { return localStorage.getItem("vp_theme"); } catch (e) { return null; } })() || "dark";
+      setTheme(initTheme);
+      setLang(initLang);
+    })();
+  </script>
+</body>
+</html>
